@@ -1,0 +1,51 @@
+{
+  "minecraft:recipes/transportation/acacia_boat": {
+    "criteria": {
+      "entered_water": "2026-01-28 16:55:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/dark_oak_boat": {
+    "criteria": {
+      "entered_water": "2026-01-28 16:55:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/birch_boat": {
+    "criteria": {
+      "entered_water": "2026-01-28 16:55:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/boat": {
+    "criteria": {
+      "entered_water": "2026-01-28 16:55:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/jungle_boat": {
+    "criteria": {
+      "entered_water": "2026-01-28 16:55:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/spruce_boat": {
+    "criteria": {
+      "entered_water": "2026-01-28 16:55:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "forest": "2026-01-28 16:54:41 +0000",
+      "beaches": "2026-01-28 17:06:22 +0000",
+      "forest_hills": "2026-01-28 16:52:45 +0000",
+      "plains": "2026-01-28 16:53:10 +0000",
+      "jungle_edge": "2026-01-28 16:54:07 +0000",
+      "taiga": "2026-01-28 16:54:52 +0000",
+      "taiga_hills": "2026-01-28 16:55:47 +0000",
+      "river": "2026-01-28 16:54:38 +0000"
+    },
+    "done": false
+  }
+}

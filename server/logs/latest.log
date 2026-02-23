@@ -1,0 +1,141 @@
+[16:38:32] [Server thread/INFO]: Starting minecraft server version 1.12.2
+[16:38:32] [Server thread/INFO]: Loading properties
+[16:38:33] [Server thread/INFO]: Default game type: SURVIVAL
+[16:38:33] [Server thread/INFO]: This server is running Paper version git-Paper-1620 (MC: 1.12.2) (Implementing API version 1.12.2-R0.1-SNAPSHOT)
+[16:38:33] [Server thread/INFO]: Debug logging is disabled
+[16:38:33] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[16:38:33] [Server thread/INFO]: Using 4 threads for Netty based IO
+[16:38:33] [Server thread/INFO]: Generating keypair
+[16:38:33] [Server thread/INFO]: Starting Minecraft server on *:25565
+[16:38:33] [Server thread/INFO]: Using epoll channel type
+[16:38:34] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[16:38:34] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[16:38:34] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[16:38:34] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[16:38:34] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[16:38:34] [Server thread/INFO]: **** Beginning UUID conversion, this may take A LONG time ****
+[16:38:34] [Server thread/INFO]: Preparing level "world"
+[16:38:34] [Server thread/INFO]: -------- World Settings For [world] --------
+[16:38:34] [Server thread/INFO]: Mob Spawn Range: 4
+[16:38:34] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[16:38:34] [Server thread/INFO]: Cane Growth Modifier: 100%
+[16:38:34] [Server thread/INFO]: Melon Growth Modifier: 100%
+[16:38:34] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[16:38:34] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[16:38:34] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[16:38:34] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[16:38:34] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[16:38:34] [Server thread/INFO]: Vine Growth Modifier: 100%
+[16:38:34] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[16:38:34] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[16:38:34] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[16:38:34] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[16:38:34] [Server thread/INFO]: Random Lighting Updates: false
+[16:38:34] [Server thread/INFO]: Structure Info Saving: true
+[16:38:34] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[16:38:34] [Server thread/INFO]: Max TNT Explosions: 100
+[16:38:34] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[16:38:34] [Server thread/INFO]: View Distance: 5
+[16:38:34] [Server thread/INFO]: Item Despawn Rate: 6000
+[16:38:34] [Server thread/INFO]: Item Merge Radius: 2.5
+[16:38:34] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[16:38:34] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[16:38:34] [Server thread/INFO]: Experience Merge Radius: 3.0
+[16:38:34] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[16:38:34] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[16:38:34] [Server thread/INFO]: -------- World Settings For [world_nether] --------
+[16:38:34] [Server thread/INFO]: Mob Spawn Range: 4
+[16:38:34] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[16:38:34] [Server thread/INFO]: Cane Growth Modifier: 100%
+[16:38:34] [Server thread/INFO]: Melon Growth Modifier: 100%
+[16:38:34] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[16:38:34] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[16:38:34] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[16:38:34] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[16:38:34] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[16:38:34] [Server thread/INFO]: Vine Growth Modifier: 100%
+[16:38:34] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[16:38:34] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[16:38:34] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[16:38:34] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[16:38:34] [Server thread/INFO]: Random Lighting Updates: false
+[16:38:34] [Server thread/INFO]: Structure Info Saving: true
+[16:38:34] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[16:38:34] [Server thread/INFO]: Max TNT Explosions: 100
+[16:38:34] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[16:38:34] [Server thread/INFO]: View Distance: 5
+[16:38:34] [Server thread/INFO]: Item Despawn Rate: 6000
+[16:38:34] [Server thread/INFO]: Item Merge Radius: 2.5
+[16:38:34] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[16:38:34] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[16:38:34] [Server thread/INFO]: Experience Merge Radius: 3.0
+[16:38:34] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[16:38:34] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[16:38:34] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
+[16:38:34] [Server thread/INFO]: Mob Spawn Range: 4
+[16:38:34] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[16:38:34] [Server thread/INFO]: Cane Growth Modifier: 100%
+[16:38:34] [Server thread/INFO]: Melon Growth Modifier: 100%
+[16:38:34] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[16:38:34] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[16:38:34] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[16:38:34] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[16:38:34] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[16:38:34] [Server thread/INFO]: Vine Growth Modifier: 100%
+[16:38:34] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[16:38:34] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[16:38:34] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[16:38:34] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[16:38:34] [Server thread/INFO]: Random Lighting Updates: false
+[16:38:34] [Server thread/INFO]: Structure Info Saving: true
+[16:38:34] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[16:38:34] [Server thread/INFO]: Max TNT Explosions: 100
+[16:38:34] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[16:38:34] [Server thread/INFO]: View Distance: 5
+[16:38:34] [Server thread/INFO]: Item Despawn Rate: 6000
+[16:38:34] [Server thread/INFO]: Item Merge Radius: 2.5
+[16:38:34] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[16:38:34] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[16:38:34] [Server thread/INFO]: Experience Merge Radius: 3.0
+[16:38:34] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[16:38:34] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[16:38:35] [Server thread/INFO]: Preparing start region for level 0 (Seed: -7254780171937948015)
+[16:38:36] [Server thread/INFO]: Preparing spawn area: 0%
+[16:38:37] [Server thread/INFO]: Preparing spawn area: 15%
+[16:38:37] [Server thread/INFO]: Preparing start region for level 1 (Seed: -7254780171937948015)
+[16:38:38] [Server thread/INFO]: Preparing start region for level 2 (Seed: -7254780171937948015)
+[16:38:38] [Server thread/INFO]: Done (4.577s)! For help, type "help" or "?"
+[16:38:38] [Server thread/INFO]: Timings Reset
+[16:38:55] [Server thread/INFO]: Banned player northkoreandaddy
+[16:42:40] [User Authenticator #1/INFO]: UUID of player Real_Agent_47 is 68f3c63e-38e1-348b-8d3d-8d4423ad9447
+[16:42:41] [Server thread/INFO]: Real_Agent_47[/0:0:0:0:0:0:0:1%0:51966] logged in with entity id 40 at ([world]-3503.378737312198, 79.0, -2141.788238980623)
+[16:44:00] [Server thread/INFO]: Real_Agent_47 lost connection: Disconnected
+[16:44:00] [Server thread/INFO]: Real_Agent_47 left the game
+[16:44:57] [User Authenticator #2/INFO]: UUID of player Real_Agent_47 is 68f3c63e-38e1-348b-8d3d-8d4423ad9447
+[16:44:57] [Server thread/INFO]: Real_Agent_47[/0:0:0:0:0:0:0:1%0:49830] logged in with entity id 150 at ([world]-3566.827071581356, 68.0, -2073.699999988079)
+[17:12:40] [Server thread/INFO]: Real_Agent_47 has made the advancement [A Terrible Fortress]
+[17:13:36] [Server thread/INFO]: Real_Agent_47 has made the advancement [Into Fire]
+[17:13:59] [User Authenticator #3/INFO]: UUID of player BlackBootyLicker is 9e1b0c32-e5c8-3d20-8251-564c0f7f6db5
+[17:14:00] [Server thread/INFO]: BlackBootyLicker[/0:0:0:0:0:0:0:1%0:48630] logged in with entity id 2246 at ([world]159.5, 70.0, 216.5)
+[17:20:28] [Server thread/INFO]: Real_Agent_47 lost connection: Disconnected
+[17:20:28] [Server thread/INFO]: Real_Agent_47 left the game
+[17:20:36] [Server thread/INFO]: BlackBootyLicker fell from a high place
+[17:20:40] [Server thread/INFO]: BlackBootyLicker lost connection: Disconnected
+[17:20:40] [Server thread/INFO]: BlackBootyLicker left the game
+[17:28:46] [User Authenticator #4/INFO]: UUID of player ILUVAUSTINBYUN67 is fe6d2f42-ac74-3cec-b8ee-07db953178fc
+[17:28:46] [Server thread/INFO]: ILUVAUSTINBYUN67[/0:0:0:0:0:0:0:1%0:55962] logged in with entity id 3254 at ([world]295.2767359297079, 70.0, 663.095580594206)
+[17:29:29] [User Authenticator #4/INFO]: UUID of player MonkeyKing is 20630026-5447-3629-b2f1-c9562db30eaa
+[17:29:29] [Server thread/INFO]: MonkeyKing[/0:0:0:0:0:0:0:1%0:48504] logged in with entity id 3440 at ([world]293.12218667847634, 79.0, 559.0567903974421)
+[17:29:49] [User Authenticator #4/INFO]: UUID of player persian_daddy is 27cc4e56-df5b-3bb5-8d64-ff75b2a05c53
+[17:29:49] [Server thread/INFO]: persian_daddy[/0:0:0:0:0:0:0:1%0:43882] logged in with entity id 3468 at ([world]447.070411026649, 85.0, -1032.0107277869554)
+[17:29:55] [Async Chat Thread - #0/INFO]: <persian_daddy> mama
+[17:30:04] [Async Chat Thread - #0/INFO]: <persian_daddy> ur blackk
+[17:32:19] [User Authenticator #5/INFO]: UUID of player NorthKoreanDaddy is b70c6c1b-660f-3309-80e2-e63d1043630c
+[17:32:20] [Server thread/INFO]: Disconnecting com.mojang.authlib.GameProfile@524c9796[id=b70c6c1b-660f-3309-80e2-e63d1043630c,name=NorthKoreanDaddy,properties={},legacy=false] (/0:0:0:0:0:0:0:1%0:44800): You are banned from this server!
+Reason: Banned by an operator.
+[17:32:20] [Server thread/INFO]: com.mojang.authlib.GameProfile@524c9796[id=b70c6c1b-660f-3309-80e2-e63d1043630c,name=NorthKoreanDaddy,properties={},legacy=false] (/0:0:0:0:0:0:0:1%0:44800) lost connection: You are banned from this server!
+Reason: Banned by an operator.
+[17:32:45] [Async Chat Thread - #1/INFO]: <persian_daddy> massah
+[17:32:46] [Async Chat Thread - #1/INFO]: <persian_daddy> stop
+[17:32:53] [Async Chat Thread - #1/INFO]: <persian_daddy> bird
+[17:32:54] [Async Chat Thread - #1/INFO]: <persian_daddy> dog

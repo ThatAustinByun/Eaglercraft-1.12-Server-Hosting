@@ -1,0 +1,9 @@
+{
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "forest_hills": "2026-02-12 19:57:28 +0000",
+      "plains": "2026-02-12 19:57:37 +0000"
+    },
+    "done": false
+  }
+}
